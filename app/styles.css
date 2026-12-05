@@ -1541,9 +1541,14 @@ textarea {
   flex: 0 0 100%;
 }
 .add-enemy {
-  /* #412: the same plain border and background as the dropdowns; no hover/active colour change. */
-  background: var(--surface);
+  /* #412/#414: the dropdowns' plain border, padding and box; the browser's default button
+     background; as wide as its text. */
   border: 1px solid var(--border);
+  padding: 6px 8px;
+  box-sizing: border-box;
+  font-size: 0.85rem; /* the dropdowns get this from .field */
+  line-height: normal;
+  height: 2rem; /* a select's own box is 32px tall (a native select adds to its line box) */
   margin-top: 0.75rem;
   border-radius: 9.4px;
 }
