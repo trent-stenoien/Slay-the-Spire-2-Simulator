@@ -187,7 +187,7 @@ function ExtraEnemies({ data, ids, onChange }: { data: GameData; ids: string[]; 
         </label>
       ))}
       {first && ids.length + 1 < MAX_ENEMIES && (
-        <button type="button" onClick={() => onChange([...ids, first.id])}>
+        <button type="button" className="add-enemy" onClick={() => onChange([...ids, first.id])}>
           Add enemy
         </button>
       )}

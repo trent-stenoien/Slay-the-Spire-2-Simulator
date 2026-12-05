@@ -1534,3 +1534,10 @@ textarea {
 .strat-choices {
   margin-top: 4px;
 }
+
+/* #410 "Add enemy": room above it, and corners halfway between the dropdowns (6px) and the relic chips
+   (pill, about 12.8px effective): (6 + 12.8) / 2 = 9.4px. */
+.add-enemy {
+  margin-top: 0.75rem;
+  border-radius: 9.4px;
+}
