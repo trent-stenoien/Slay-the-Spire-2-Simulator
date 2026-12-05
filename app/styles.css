@@ -1541,6 +1541,9 @@ textarea {
   flex: 0 0 100%;
 }
 .add-enemy {
+  /* #412: the same plain border and background as the dropdowns; no hover/active colour change. */
+  background: var(--surface);
+  border: 1px solid var(--border);
   margin-top: 0.75rem;
   border-radius: 9.4px;
 }
